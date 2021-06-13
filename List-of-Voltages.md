@@ -13,11 +13,11 @@ The value in EU/t represents the **Maximum** EU/t that anything of that tier can
 |LuV*|32768|Ludicrous Voltage|
 |ZPM*|131072|Zero Point Module|
 |UV*|524288|Ultimate Voltage|
-|UHV*|2097152|Ultra High Voltage|
-|UEV*|8388608|Ultra Extreme Voltage|
-|UIV**|33554432|Ultra Insane Voltage|
-|UMV**|134217728|Ultimate Mega Voltage|
-|UXV**|536870912|Ultimate Extended Mega Voltage|
+|UHV*|2097152|Highly Ultimate Voltage|
+|UEV*|8388608|Extremely Ultimate Voltage|
+|UIV**|33554432|Insanely Ultimate Voltage|
+|UMV**|134217728|Mega Ultimate Voltage|
+|UXV**|536870912|Extended Mega Ultimate Voltage|
 |MAX**|2147483647|Maximum Voltage|
 
 \* - Voltages added by Gregicality
